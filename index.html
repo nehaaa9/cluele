@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cluele: the daily high-society mystery</title>
+<meta name="description" content="A new society mystery every day. Six suspects, six statements, one liar. Can you name the thief?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1>CLUELE</h1><p id="meta"></p></header>
+  <section id="scene"></section>
+  <section class="panel" id="clues" aria-live="polite"></section>
+  <h2>The suspects <small id="left"></small></h2>
+  <p class="hint">Tap a card to rule someone out. Press Accuse when you're sure.</p>
+  <section id="grid"></section>
+  <section class="panel" id="result" hidden></section>
+  <nav>
+    <button id="practice">Practice case</button>
+    <button id="daily">Today's case</button>
+    <button id="how">How to play</button>
+  </nav>
+  <dialog id="help">
+    <h2>How to play</h2>
+    <p>Something priceless was stolen at a society event. One of six guests is the thief.</p>
+    <p>You start with three witness statements. Exactly one witness is lying, and you don't know which. The thief is the only guest who contradicts exactly one statement. Count the contradictions for each guest.</p>
+    <p>Each wrong accusation reveals another statement. You have four accusations.</p>
+    <button id="close">Begin</button>
+  </dialog>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
